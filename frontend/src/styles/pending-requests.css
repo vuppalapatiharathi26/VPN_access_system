@@ -1,0 +1,271 @@
+/* ============================================
+   PENDING REQUESTS STYLES
+   ============================================ */
+
+/* .pending-card {
+  animation: fadeIn 0.3s ease-in;
+} */
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Empty State */
+.empty-state-pending {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #fff3cd 0%, #ffeaa7 100%);
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.empty-state-pending .empty-icon {
+  font-size: 64px;
+  margin-bottom: 20px;
+}
+
+.empty-state-pending h3 {
+  color: #856404;
+  margin-bottom: 10px;
+  font-size: 24px;
+  border: none;
+  padding: 0;
+}
+
+.empty-state-pending p {
+  color: #856404;
+  font-size: 16px;
+  opacity: 0.8;
+}
+
+/* Table Container */
+.table-container {
+  overflow-x: auto;
+  margin-top: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Pending Table */
+.pending-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  min-width: 1000px;
+}
+
+.pending-table thead {
+  background: #ffc107;
+}
+
+.pending-table th {
+  color: #856404;
+  padding: 15px;
+  text-align: left;
+  font-weight: 700;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+  border-bottom: 3px solid #ffb300;
+}
+
+.pending-table tbody tr {
+  border-bottom: 1px solid #f0f0f0;
+  transition: all 0.2s;
+}
+
+/* .pending-table tbody tr:hover {
+  background: #fffbf0;
+  transform: scale(1.01);
+} */
+
+.pending-table td {
+  padding: 15px;
+  font-size: 14px;
+  color: #333;
+  vertical-align: middle;
+}
+
+/* Cell Specific Styles */
+.index-cell {
+  font-weight: bold;
+  color: #856404;
+  width: 50px;
+}
+
+.email-cell {
+  font-weight: 600;
+  color: #667eea;
+}
+
+.reason-cell {
+  max-width: 300px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: help;
+}
+
+.duration-cell {
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.date-cell {
+  white-space: nowrap;
+  color: #666;
+  font-size: 13px;
+}
+
+.comment-cell {
+  min-width: 200px;
+}
+
+.actions-cell {
+  min-width: 220px;
+}
+
+/* Comment Input */
+.comment-input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 2px solid #ffc107;
+  border-radius: 5px;
+  font-size: 13px;
+  transition: all 0.3s;
+}
+
+.comment-input:focus {
+  outline: none;
+  border-color: #ffb300;
+  box-shadow: 0 0 0 3px rgba(255, 193, 7, 0.2);
+}
+
+/* Action Buttons */
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.action-buttons button {
+  flex: 1;
+  padding: 8px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s;
+  white-space: nowrap;
+}
+
+.action-buttons button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.approve-btn {
+  background: #28a745;
+  color: white;
+}
+
+/* .approve-btn:hover:not(:disabled) {
+  background: #218838;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(40, 167, 69, 0.3);
+} */
+
+.reject-btn {
+  background: #dc3545;
+  color: white;
+}
+
+/* .reject-btn:hover:not(:disabled) {
+  background: #c82333;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(220, 53, 69, 0.3);
+} */
+
+/* Pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 30px;
+  padding: 20px 0;
+}
+
+.pagination-btn {
+  padding: 10px 20px;
+  background: #ffc107;
+  color: #856404;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+/* .pagination-btn:hover:not(:disabled) {
+  background: #ffb300;
+  transform: translateY(-2px);
+} */
+
+.pagination-btn:disabled {
+  background: #ccc;
+  color: #999;
+  cursor: not-allowed;
+}
+
+.pagination-numbers {
+  display: flex;
+  gap: 5px;
+}
+
+.pagination-number {
+  width: 40px;
+  height: 40px;
+  background: white;
+  color: #ffc107;
+  border: 2px solid #ffc107;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* .pagination-number:hover {
+  background: #fff3cd;
+} */
+
+.pagination-number.active {
+  background: #ffc107;
+  color: #856404;
+}
+
+.pagination-ellipsis {
+  padding: 0 10px;
+  color: #999;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .pending-table {
+    font-size: 12px;
+  }
+
+  .pending-table th,
+  .pending-table td {
+    padding: 10px;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+}

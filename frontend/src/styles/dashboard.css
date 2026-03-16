@@ -1,0 +1,120 @@
+/* ============================================
+   COMMON DASHBOARD STYLES (User & Admin)
+   ============================================ */
+
+.dashboard {
+  
+  min-height: 100vh;
+  background: #FFC0CB;
+  background: linear-gradient(90deg, rgb(246, 215, 220) 12%, rgb(85, 85, 199) 71%, rgba(0, 212, 255, 1) 97%);
+}
+
+/* Navbar */
+.navbar {
+  border-radius: 16px;
+  margin-bottom: 25px;
+  background: #d7bebe2e;
+  margin-bottom: 50px;
+  padding: 40px 40px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h1 {
+  color: black;
+    font-size: 30px;
+    margin: 10px;
+    font-weight: 1000;
+}
+
+.nav-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logout-btn {
+  background: #dc3545 !important;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+/* .logout-btn:hover {
+  background: #c82333 !important;
+  transform: translateY(-2px);
+} */
+
+/* Dashboard Content */
+.dashboard-content {
+  padding: 30px 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Card */
+.card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  margin-bottom: 30px;
+  overflow: auto; 
+}
+
+
+.card h2 {
+  color: #333;
+  margin: 0 0 20px 0;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.card h3 {
+  color: #555;
+  margin: 0 0 15px 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Container */
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .navbar h1 {
+    font-size: 20px;
+  }
+
+  .nav-buttons {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .dashboard-content {
+    padding: 20px 10px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+}
+.submit-btn{
+  color: aliceblue;
+  background-color: #555;
+}
